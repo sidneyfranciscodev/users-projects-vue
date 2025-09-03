@@ -31,7 +31,7 @@ const sorting = ref(null);
 const availableUsers = computed(() => {
   let users = [];
   if (activeSearchTerm.value) {
-    users = props.users.filter((usr) => usr.fullName.includes(activeSearchTerm.value));
+    users = props.users.filter((usr) => usr.fullName.toLowerCase().includes(activeSearchTerm.value));
   } else if (props.users) {
     users = props.users;
   }
