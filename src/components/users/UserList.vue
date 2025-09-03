@@ -54,10 +54,10 @@ const displayedUsers = computed(() => {
   });
 });
 
-const updateSearch = (val) => enteredSearchTerm.value = val;
-const sort = (mode) => sorting.value = mode;
+const updateSearch = val => enteredSearchTerm.value = val;
+const sort = mode => sorting.value = mode;
 
-watch(enteredSearchTerm, (val) => {
+watch(enteredSearchTerm, val => {
   setTimeout(() => {
     if (val === enteredSearchTerm.value) {
       activeSearchTerm.value = val;
